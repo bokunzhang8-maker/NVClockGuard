@@ -1,0 +1,9 @@
+# Runtime logs, build binaries, and local handoff notes
+*.log
+*.exe
+*.lnk
+*.tmp
+*.user
+HANDOFF_TO_CHATGPT.md
+Thumbs.db
+.DS_Store
